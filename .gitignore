@@ -1,0 +1,11 @@
+backend/.env
+backend/.venv/
+backend/__pycache__/
+backend/*.db
+**/__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.vercel
+.DS_Store
